@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+header{
+    background-color: white;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+}
+.menu_line{
+    color: blue;
+    text-decoration: underline;
+    margin-right: 20px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.main_content{
+    width:65%;
+    padding-right:20px;
+}
+
+
+.side_content{
+    width: 30%
+}
+
+.box{
+    border-color: green;
+    background-color: rgb(243, 211, 142);
+    border: 2px solid green;
+   
+}
+
+
+.small_image{
+    width:50px;
+    height:50px;
+    margin-bottom:10px;
+    position: right;
+}
+
+
+
+
+ul{
+    padding: 0;
+    list-style-image: url(.//hinh/Apple.jpg);
+}
+
+ul li{
+    margin-bottom: 10px;
+}
+
+#chudo{
+    color: red;
+}
+h2,h4{
+    color: rgb(132, 132, 21);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#chuxanh{
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#chuvang{
+    color: rgb(132, 132, 21);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#nenxam{
+    background-color: gray;
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 30px;
+    display: inline-block;
+    
+}
+
+#innghieng{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style:italic;
+    color: green;
+}
